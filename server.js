@@ -11,10 +11,11 @@ app.use(express.json());
 const SECRET_KEY = 'myblogsecret123';
 
 const db = mysql.createConnection({
-    host: 'localhost',
+    host: 'tramway.proxy.rlw.net',
     user: 'root',
-    password: '2372BCSTmlmtgfkjhjr@',
-    database: 'myblog'
+    password: 'CYNCSZaubcHaVZyLJYMoZzGygvfqeStN',
+    database: 'railw'
+    port: 52151
 });
 
 db.connect(function(err) {
